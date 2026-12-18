@@ -1,0 +1,52 @@
+Sender: LSF System <lsfadmin@polus-c4-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1669999: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o hybrid_cuda.%J.out;#BSUB -e hybrid_cuda.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_cuda 800 1200> in cluster <MSUCluster> Done
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o hybrid_cuda.%J.out;#BSUB -e hybrid_cuda.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_cuda 800 1200> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 19:24:38 2026
+Job was executed on host(s) <polus-c4-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 19:26:15 2026
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02/task_cuda> was used as the working directory.
+Started at Fri Dec 18 19:26:15 2026
+Terminated at Fri Dec 18 19:26:35 2026
+Results reported at Fri Dec 18 19:26:35 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 1
+#BSUB -W 00:15
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -o hybrid_cuda.%J.out
+#BSUB -e hybrid_cuda.%J.err
+OMP_NUM_THREADS=1 mpiexec ./hybrid_cuda 800 1200
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   14.37 sec.
+    Max Memory :                                 136 MB
+    Average Memory :                             109.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                14
+    Run time :                                   20 sec.
+    Turnaround time :                            117 sec.
+
+The output (if any) follows:
+
+Step C: MPI=1 Grid=800x1200 iters=1613 time=15.3774 s (kernel 15377.40 ms)
+rank 0: w(400,300) = -0.181022
+rank 0: w(400,900) = 0.841471
+
+
+PS:
+
+Read file <hybrid_cuda.1669999.err> for stderr output of this job.
+

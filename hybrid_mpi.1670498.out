@@ -1,0 +1,53 @@
+Sender: LSF System <lsfadmin@polus-c2-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1670498: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 20;#BSUB -W 00:30;#BSUB -o hybrid_mpi.%J.out;#BSUB -e hybrid_mpi.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_mpi 1500 1500> in cluster <MSUCluster> Exited
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 20;#BSUB -W 00:30;#BSUB -o hybrid_mpi.%J.out;#BSUB -e hybrid_mpi.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_mpi 1500 1500> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 20:44:20 2026
+Job was executed on host(s) <8*polus-c2-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 20:57:36 2026
+                            <12*polus-c4-ib.bmc.hpc.cs.msu.ru>
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02/task_cuda> was used as the working directory.
+Started at Fri Dec 18 20:57:36 2026
+Terminated at Fri Dec 18 21:27:40 2026
+Results reported at Fri Dec 18 21:27:40 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 20
+#BSUB -W 00:30
+#BSUB -o hybrid_mpi.%J.out
+#BSUB -e hybrid_mpi.%J.err
+OMP_NUM_THREADS=1 mpiexec ./hybrid_mpi 1500 1500
+
+------------------------------------------------------------
+
+TERM_RUNLIMIT: job killed after reaching LSF run time limit.
+Exited with exit code 140.
+
+Resource usage summary:
+
+    CPU time :                                   28576.00 sec.
+    Max Memory :                                 1398 MB
+    Average Memory :                             1299.07 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              25
+    Max Threads :                                133
+    Run time :                                   1804 sec.
+    Turnaround time :                            2600 sec.
+
+The output (if any) follows:
+
+--------------------------------------------------------------------------
+mpiexec noticed that process rank 3 with PID 0 on node polus-c2-ib exited on signal 12 (User defined signal 2).
+--------------------------------------------------------------------------
+
+
+PS:
+
+Read file <hybrid_mpi.1670498.err> for stderr output of this job.
+

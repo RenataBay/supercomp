@@ -1,0 +1,49 @@
+Sender: LSF System <lsfadmin@polus-c2-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1670236: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:30;#BSUB -o hybrid_mpi.%J.out;#BSUB -e hybrid_mpi.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_mpi 1500 1500> in cluster <MSUCluster> Done
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:30;#BSUB -o hybrid_mpi.%J.out;#BSUB -e hybrid_mpi.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_mpi 1500 1500> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 20:27:36 2026
+Job was executed on host(s) <polus-c2-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 20:27:36 2026
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02/task_cuda> was used as the working directory.
+Started at Fri Dec 18 20:27:36 2026
+Terminated at Fri Dec 18 20:43:29 2026
+Results reported at Fri Dec 18 20:43:29 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 1
+#BSUB -W 00:30
+#BSUB -o hybrid_mpi.%J.out
+#BSUB -e hybrid_mpi.%J.err
+OMP_NUM_THREADS=1 mpiexec ./hybrid_mpi 1500 1500
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   2861.48 sec.
+    Max Memory :                                 295 MB
+    Average Memory :                             243.93 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                15
+    Run time :                                   959 sec.
+    Turnaround time :                            953 sec.
+
+The output (if any) follows:
+
+MPI=1 OMP=4 total=4 Grid=1500x1500 iters=3001 time=911.8327 s
+
+
+PS:
+
+Read file <hybrid_mpi.1670236.err> for stderr output of this job.
+

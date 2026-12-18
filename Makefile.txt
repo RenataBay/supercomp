@@ -1,0 +1,13 @@
+ARCH = sm_60
+HOST_COMP = mpicc
+
+NVCC = nvcc
+NVCCFLAGS = -O2 -arch=$(ARCH) -ccbin $(HOST_COMP) -Xlinker -lstdc++
+
+all: hybrid_cuda
+
+hybrid_cuda: hybrid_cuda.cu
+	$(NVCC) $(NVCCFLAGS) -o $@ $<
+
+clean:
+	rm -f hybrid_cuda

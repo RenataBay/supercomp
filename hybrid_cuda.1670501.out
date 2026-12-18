@@ -1,0 +1,53 @@
+Sender: LSF System <lsfadmin@polus-c4-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1670501: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 2;#BSUB -W 00:30;#BSUB -gpu "num=2:mode=exclusive_process";#BSUB -o hybrid_cuda.%J.out;#BSUB -e hybrid_cuda.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_cuda 1500 1500> in cluster <MSUCluster> Exited
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 2;#BSUB -W 00:30;#BSUB -gpu "num=2:mode=exclusive_process";#BSUB -o hybrid_cuda.%J.out;#BSUB -e hybrid_cuda.%J.err;OMP_NUM_THREADS=1 mpiexec ./hybrid_cuda 1500 1500> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 20:45:11 2026
+Job was executed on host(s) <2*polus-c4-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-611-02> in cluster <MSUCluster> at Fri Dec 18 20:58:37 2026
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-611/edu-cmc-skmodel26-611-02/task_cuda> was used as the working directory.
+Started at Fri Dec 18 20:58:37 2026
+Terminated at Fri Dec 18 21:28:42 2026
+Results reported at Fri Dec 18 21:28:42 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-611-02 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 2
+#BSUB -W 00:30
+#BSUB -gpu "num=2:mode=exclusive_process"
+#BSUB -o hybrid_cuda.%J.out
+#BSUB -e hybrid_cuda.%J.err
+OMP_NUM_THREADS=1 mpiexec ./hybrid_cuda 1500 1500
+
+------------------------------------------------------------
+
+TERM_RUNLIMIT: job killed after reaching LSF run time limit.
+Exited with exit code 140.
+
+Resource usage summary:
+
+    CPU time :                                   3608.00 sec.
+    Max Memory :                                 3962 MB
+    Average Memory :                             2129.24 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              6
+    Max Threads :                                19
+    Run time :                                   1805 sec.
+    Turnaround time :                            2611 sec.
+
+The output (if any) follows:
+
+--------------------------------------------------------------------------
+mpiexec noticed that process rank 0 with PID 0 on node polus-c4-ib exited on signal 12 (User defined signal 2).
+--------------------------------------------------------------------------
+
+
+PS:
+
+Read file <hybrid_cuda.1670501.err> for stderr output of this job.
+
